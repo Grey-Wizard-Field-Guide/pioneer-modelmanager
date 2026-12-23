@@ -1,0 +1,34 @@
+# A graphics card with 8 GB or more, through Vulkan. Measured on one 12 GB card: up to about 6.0 GiB of graphics memory
+# for both models together; 8 GB cards are untested.
+name = "gpu-8gb"
+summary = "graphics card, 8 GB or more"
+min_device_mib = 8000
+# The Vulkan loader; the card's own Vulkan driver comes on top of it.
+needs = ["libvulkan.so.1"]
+models = ["qwen3.5-4b", "qwen3-embedding-0.6b"]
+
+[all]
+flash-attn = "on"
+jinja = "true"
+parallel = "1"
+
+[model."qwen3.5-4b"]
+ctx-size = "32768"
+# No copies of old prompts in ordinary memory: summaries rarely share one, and by default they may take 8 GiB.
+cache-ram = "0"
+cache-type-k = "q8_0"
+cache-type-v = "q8_0"
+n-gpu-layers = "99"
+reasoning-format = "deepseek"
+reasoning-budget = "0"
+presence-penalty = "1.5"
+top-k = "20"
+top-p = "0.95"
+
+[model."qwen3-embedding-0.6b"]
+embeddings = "true"
+pooling = "last"
+ctx-size = "4096"
+cache-type-k = "q8_0"
+cache-type-v = "q8_0"
+n-gpu-layers = "99"

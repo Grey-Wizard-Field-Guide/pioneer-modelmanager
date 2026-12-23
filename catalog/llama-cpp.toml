@@ -1,0 +1,15 @@
+# The llama.cpp build Pioneer Model Manager runs, from llama.cpp's own release page, pinned by SHA-256.
+# The Vulkan build also runs on the processor alone: without a usable Vulkan device it skips that backend.
+# It needs GCC's OpenMP runtime (libgomp.so.1) and OpenSSL 3 (libssl.so.3, libcrypto.so.3) from the system.
+
+build = "b13559"
+name = "llama.cpp"
+maker = "the ggml authors"
+licence = "MIT"
+licence_source = "https://github.com/ggml-org/llama.cpp/blob/b13559/LICENSE"
+url = "https://github.com/ggml-org/llama.cpp/releases/download/b13559/llama-b13559-bin-ubuntu-vulkan-x64.tar.gz"
+file = "llama-b13559-bin-ubuntu-vulkan-x64.tar.gz"
+size = 29481739
+sha256 = "54c47b58beee834979eab8ea12c7aa6a79c899b93dce2e9dc19c5991dd9c5a6f"
+folder = "llama-b13559"
+needs = ["libgomp.so.1", "libssl.so.3", "libcrypto.so.3"]

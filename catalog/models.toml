@@ -1,0 +1,29 @@
+# The models Pioneer Model Manager can download. Every entry is pinned: the exact revision, the file, its size and
+# its SHA-256, and the licence its makers publish it under. Only Apache-2.0, MIT and CC-BY-4.0 are allowed; the
+# program refuses any other licence, whatever this file says.
+
+[[model]]
+id = "qwen3.5-4b"
+name = "Qwen3.5 4B"
+role = "chat"
+maker = "Qwen"
+prepared_by = "unsloth"
+licence = "Apache-2.0"
+licence_source = "https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/LICENSE"
+file = "Qwen3.5-4B-Q4_K_M.gguf"
+url = "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf"
+size = 2740937888
+sha256 = "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+
+[[model]]
+id = "qwen3-embedding-0.6b"
+name = "Qwen3 Embedding 0.6B"
+role = "embeddings"
+maker = "Qwen"
+prepared_by = ""
+licence = "Apache-2.0"
+licence_source = "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF/blob/370f27d7550e0def9b39c1f16d3fbaa13aa67728/README.md"
+file = "Qwen3-Embedding-0.6B-Q8_0.gguf"
+url = "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF/resolve/370f27d7550e0def9b39c1f16d3fbaa13aa67728/Qwen3-Embedding-0.6B-Q8_0.gguf"
+size = 639150592
+sha256 = "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439"

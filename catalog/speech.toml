@@ -1,0 +1,32 @@
+# The speech model Pioneer Model Manager can download, for dictation. It is optional and accepted on its own
+# (`speech plan`, then `speech fetch --accept`). Every file is pinned: the exact revision, the file, its size and
+# its SHA-256. The licence rule is the same as for the models: Apache-2.0, MIT and CC-BY-4.0 only.
+# The program does not run it: another program reads the folder, which holds exactly these files, named as here.
+
+[[speech]]
+id = "parakeet-tdt-0.6b-v3"
+name = "Parakeet TDT 0.6B v3"
+role = "dictation"
+maker = "NVIDIA"
+prepared_by = "istupakov"
+licence = "CC-BY-4.0"
+licence_source = "https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx/blob/2b137ccbd5ba5421c1e1391a227af0ab94a9beb5/README.md"
+folder = "parakeet-tdt-0.6b-v3"
+
+[[speech.file]]
+file = "encoder-model.int8.onnx"
+url = "https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx/resolve/2b137ccbd5ba5421c1e1391a227af0ab94a9beb5/encoder-model.int8.onnx"
+size = 636386400
+sha256 = "e8d4ad9e39f32d3fa75d7b688bd125fb9e4e471f84ef633254d8407982c80642"
+
+[[speech.file]]
+file = "decoder_joint-model.int8.onnx"
+url = "https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx/resolve/2b137ccbd5ba5421c1e1391a227af0ab94a9beb5/decoder_joint-model.int8.onnx"
+size = 23543873
+sha256 = "d72f8bc415771d70a03ce0bc5cb4d585ea1affb38d6c8177b44552915e5863b6"
+
+[[speech.file]]
+file = "vocab.txt"
+url = "https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx/resolve/2b137ccbd5ba5421c1e1391a227af0ab94a9beb5/vocab.txt"
+size = 93939
+sha256 = "d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d"

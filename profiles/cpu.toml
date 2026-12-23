@@ -1,0 +1,31 @@
+# The processor alone: the same models and settings, nothing offloaded. Summaries are slow.
+name = "cpu"
+summary = "the processor alone (slow)"
+min_device_mib = 0
+models = ["qwen3.5-4b", "qwen3-embedding-0.6b"]
+
+[all]
+flash-attn = "on"
+jinja = "true"
+parallel = "1"
+
+[model."qwen3.5-4b"]
+ctx-size = "32768"
+# No copies of old prompts in ordinary memory: summaries rarely share one, and by default they may take 8 GiB.
+cache-ram = "0"
+cache-type-k = "q8_0"
+cache-type-v = "q8_0"
+n-gpu-layers = "0"
+reasoning-format = "deepseek"
+reasoning-budget = "0"
+presence-penalty = "1.5"
+top-k = "20"
+top-p = "0.95"
+
+[model."qwen3-embedding-0.6b"]
+embeddings = "true"
+pooling = "last"
+ctx-size = "4096"
+cache-type-k = "q8_0"
+cache-type-v = "q8_0"
+n-gpu-layers = "0"
